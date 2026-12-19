@@ -2,13 +2,13 @@
   "role": "regression-watcher",
   "label": "Regression Watcher",
   "status": "completed",
-  "startedAt": "2026-12-19T17:44:42.496970+00:00",
+  "startedAt": "2026-12-19T20:38:09.402880+00:00",
   "goal": "Review this repository for safe, authorized improvements.",
   "regression": {
     "currentCandidates": 2,
     "newCandidates": 0,
     "previousCheckpointAvailable": true
   },
-  "durationSeconds": 0.25,
-  "finishedAt": "2026-12-19T17:44:42.751318+00:00"
+  "durationSeconds": 0.06,
+  "finishedAt": "2026-12-19T20:38:09.462294+00:00"
 }
