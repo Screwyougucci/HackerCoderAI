@@ -2,7 +2,7 @@
   "role": "validation-reviewer",
   "label": "Validation Reviewer",
   "status": "completed",
-  "startedAt": "2026-12-22T18:23:10.877341+00:00",
+  "startedAt": "2026-12-22T23:23:23.047554+00:00",
   "goal": "Review this repository for safe, authorized improvements.",
   "review": {
     "candidateCount": 2,
@@ -23,5 +23,5 @@
     "note": "Static pattern matches are leads, not confirmed vulnerabilities. No exploit attempts are performed."
   },
   "durationSeconds": 0.01,
-  "finishedAt": "2026-12-22T18:23:10.888399+00:00"
+  "finishedAt": "2026-12-22T23:23:23.062230+00:00"
 }
