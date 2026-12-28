@@ -2,7 +2,7 @@
   "role": "source-scanner",
   "label": "Source Scanner",
   "status": "completed",
-  "startedAt": "2026-12-28T02:59:39.556145+00:00",
+  "startedAt": "2026-12-28T10:51:31.870075+00:00",
   "goal": "Review this repository for safe, authorized improvements.",
   "findings": [
     {
@@ -22,6 +22,6 @@
       "confidence": "heuristic"
     }
   ],
-  "durationSeconds": 0.01,
-  "finishedAt": "2026-12-28T02:59:39.565074+00:00"
+  "durationSeconds": 0.02,
+  "finishedAt": "2026-12-28T10:51:31.887897+00:00"
 }
